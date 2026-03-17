@@ -1,0 +1,70 @@
+/* PRODUCT CARD HOVER */
+
+.product-card{
+transition:0.25s;
+}
+
+.product-card:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+/* HERO GRADIENT */
+
+.hero{
+background:linear-gradient(135deg,#28c05c,#1faa4b);
+}
+
+
+/* ADD BUTTON HOVER */
+
+.add-btn:hover{
+background:#1faa4b;
+}
+
+
+/* CART ITEM HOVER */
+
+.cart-item{
+transition:0.2s;
+}
+
+.cart-item:hover{
+background:#f9fafb;
+padding:6px;
+border-radius:8px;
+}
+
+
+/* QUANTITY BUTTON HOVER */
+
+.qty-controls button:hover{
+background:#1faa4b;
+}
+
+
+/* CATEGORY HOVER */
+
+.cat-btn:hover{
+background:#dfe4ea;
+}
+
+
+/* SCROLLBAR */
+
+.cart-items::-webkit-scrollbar{
+width:6px;
+}
+
+.cart-items::-webkit-scrollbar-thumb{
+background:#ccc;
+border-radius:10px;
+}
+
+
+/* CART SLIDE ANIMATION */
+
+.cart-drawer{
+transition:right .35s ease;
+}
